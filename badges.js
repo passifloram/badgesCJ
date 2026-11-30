@@ -86,6 +86,7 @@
         'gang-blue-orchid': ['Blue Orchid', 'the-gangs/blue-orchid.png'],
         'gang-saints-of-nowhere-1': ['Saints of nowhere', 'the-gangs/saints-of-nowhere-1.png'],
         'gang-saints-of-nowhere-2': ['Saints of nowhere', 'the-gangs/saints-of-nowhere-2.png'],
+        'gang-tko': ['TKO', 'the-gangs/tko.png'],
 
         'music-violin': ['Violon', 'music-of-my-life/violin.png'],
         'music-solo': ['Artiste solo', 'music-of-my-life/solo.png'],
