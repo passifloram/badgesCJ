@@ -95,6 +95,7 @@
         'music-vocals': ['Chant', 'music-of-my-life/vocals.png'],
         'music-harp-1': ['Harpe', 'music-of-my-life/harp-1.png'],
         'music-guitar': ['Guitare', 'music-of-my-life/guitar.png'],
+        'music-basse': ['Basse', 'music-of-my-life/basse.png'],
         'music-band': ['Groupe', 'music-of-my-life/band.png'],
         'music-electronic': ['Musique électronique', 'music-of-my-life/electronic.png'],
         'music-drums': ['Batterie', 'music-of-my-life/drums.png'],
